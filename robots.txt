@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://palmar.lowicz.com.pl/sitemap.xml

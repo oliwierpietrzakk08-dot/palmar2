@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palmar - Profesjonalna wycinka i pielęgnacja drzew</title>
+    <meta name="description" content="Firma Palmar oferuje profesjonalną wycinkę drzew, pielęgnację zieleni oraz sprzedaż i sadzenie tui w Łowiczu i okolicach.">
+    <meta property="og:title" content="Palmar - Profesjonalna wycinka i pielęgnacja drzew">
+    <meta property="og:description" content="Profesjonalna wycinka drzew, pielęgnacja zieleni. Działamy w Łowiczu i okolicach.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="/" class="logo" style="display: flex; align-items: center; gap: 10px;">
+                <img src="/logo.jpg" alt="Palmar Logo" style="height: 40px; width: auto;" id="main-logo" onerror="this.style.display='none'">
+                PALMAR
+            </a>
+            <div class="nav-wrapper">
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="/o-nas/" class="nav-link">O nas</a></li>
+                        <li><a href="/pielegnacja/" class="nav-link">Pielęgnacja zieleni</a></li>
+                        <li><a href="/wycinka/" class="nav-link">Wycinka drzew</a></li>
+                        <li><a href="/tuje/" class="nav-link">Tuje</a></li>
+                        <li><a href="/cennik/" class="nav-link">Cennik</a></li>
+                        <li><a href="/realizacje/" class="nav-link">Realizacje</a></li>
+                        <li><a href="/kontakt/" class="nav-link">Kontakt</a></li>
+                        <li class="nav-mobile-cta"><a href="tel:+48783672957" class="btn btn-accent"><i class="fa-solid fa-phone"></i> Zadzwoń teraz</a></li>
+                    </ul>
+                </nav>
+                <a href="tel:+48783672957" class="btn btn-accent nav-cta-desktop"><i class="fa-solid fa-phone"></i> Zadzwoń teraz</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content animate-on-load">
+            <p style="font-size: 1.2rem; font-weight: 500; margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 2px;">Marcin Czubak</p>
+            <h1 class="hero-title">Profesjonalna wycinka<br>i pielęgnacja drzew</h1>
+            <p class="hero-subtitle">Działamy na terenie Łowicza i okolic. Szybko, bezpiecznie, kompleksowo.</p>
+            <div class="hero-buttons">
+                                <a href="/realizacje/" class="btn btn-outline">Zobacz realizacje</a>
+            </div>
+            <div class="hero-buttons" style="margin-top: 1.5rem;">
+                <a href="tel:+48783672957" class="btn btn-accent"><i class="fa-solid fa-phone"></i> Zadzwoń</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="services section bg-secondary" id="uslugi">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Nasze usługi</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon"><i class="fa-solid fa-tree"></i></div>
+                    <h3 class="service-name">Wycinka drzew</h3>
+                    <p class="service-desc">Profesjonalne usuwanie drzew każdej wielkości, w tym w trudnych warunkach.</p>
+                </div>
+                <div class="service-card fade-in delay-1">
+                    <div class="service-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <h3 class="service-name">Pielęgnacja zieleni</h3>
+                    <p class="service-desc">Przycinanie, formowanie koron, usuwanie suchych gałęzi oraz prace pielęgnacyjne.</p>
+                </div>
+                <div class="service-card fade-in delay-2">
+                    <div class="service-icon"><i class="fa-solid fa-seedling"></i></div>
+                    <h3 class="service-name">Tuje i nasadzenia</h3>
+                    <p class="service-desc">Sprzedaż i sadzenie tui oraz innych roślin ozdobnych do Twojego ogrodu.</p>
+                </div>
+                <div class="service-card fade-in delay-3">
+                    <div class="service-icon"><i class="fa-solid fa-truck"></i></div>
+                    <h3 class="service-name">Wywóz i utylizacja</h3>
+                    <p class="service-desc">Kompleksowe uprzątnięcie terenu po pracach. Zostawiamy idealny porządek.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem;" class="fade-in">
+                <a href="/uslugi/" class="btn btn-accent">Zobacz pełną ofertę usług</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-us section" id="dlaczego-my">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Dlaczego warto nam zaufać</h2>
+            </div>
+            <div class="counters fade-in delay-1" id="counters">
+                <div class="counter-box">
+                    <div class="counter-value"><span class="counter-number" data-target="15">0</span><span class="counter-plus">+</span></div>
+                    <p class="counter-text">lat doświadczenia</p>
+                </div>
+                <div class="counter-box">
+                    <div class="counter-value"><span class="counter-number" data-target="500">0</span><span class="counter-plus">+</span></div>
+                    <p class="counter-text">zrealizowanych zleceń</p>
+                </div>
+                <div class="counter-box">
+                    <div class="counter-value"><span class="counter-number" data-target="100">0</span><span class="counter-plus">%</span></div>
+                    <p class="counter-text">zadowolonych klientów</p>
+                </div>
+            </div>
+            <div class="features-grid fade-in delay-2">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h4>Ubezpieczenie OC</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h4>Nowoczesny sprzęt</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-stopwatch"></i></div>
+                    <h4>Szybka realizacja</h4>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fa-solid fa-calculator"></i></div>
+                    <h4>Bezpłatna wycena</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery section bg-secondary" id="realizacje">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Nasze realizacje</h2>
+            </div>
+            <div class="gallery-grid" id="dynamic-gallery">
+                <!-- Zdjęcia ze zrealizowanych prac załadują się z folderu automatycznie -->
+            </div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="/realizacje/" class="btn btn-outline">Więcej realizacji</a>
+            </div>
+        </div>
+        <div class="lightbox" id="lightbox">
+            <div class="lightbox-overlay"></div>
+            <button class="lightbox-close" aria-label="Zamknij galerę">&times;</button>
+            <button class="lightbox-prev" aria-label="Poprzednie zdjęcie"><i class="fa-solid fa-chevron-left"></i></button>
+            <img class="lightbox-img" src="" alt="Powiększone zdjęcie">
+            <button class="lightbox-next" aria-label="Następne zdjęcie"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <section class="pricing section" id="cennik">
+        <div class="container" style="text-align: center;">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Cennik usług</h2>
+                <p class="section-subtitle">Każda wycena jest bezpłatna i indywidualna</p>
+            </div>
+            
+            <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-muted); max-width: 800px; margin: 0 auto 3rem;">
+                Nie posiadamy ściśle ustalonego cennika. Każde zlecenie musi być wyceniane indywidualnie i to najlepiej po dokładnych oględzinach miejsca planowanych prac. 
+            </p>
+            
+            <a href="/cennik/" class="btn btn-accent">Sprawdź od czego zależna jest wycena</a>
+        </div>
+    </section>
+
+    <section class="testimonials section bg-secondary" id="opinie">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Co mówią nasi klienci</h2>
+            </div>
+            <div class="testimonial-slider-container fade-in delay-1" id="testimonial-slider">
+                <div class="testimonial-tracks" id="testimonial-tracks">
+<div class="testimonial-slide active">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">Lubię zieleń, ale kilkadziesiąt drzew, ich wielkość zaczynały stwarzać zagrożenie. Pan Marcin bardzo fachowo nam w tym pomógł. Wyciął zbędne drzewa, inne zaś fachowo przyciął. Bezpieczeństwo na pierwszym planie, ale bez naciągania na... Więcej</p>
+                        <div class="testimonial-author">
+                            <h4>Dariusz Kurek</h4>
+                            <p>Opinia z: Google · 3 lata temu</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">Naprawdę solidna i fachowa firma. Dwie duże stare sosny wycięte w mgnieniu oka, razem z frezowaniem pni oraz posprzątaniem ogródka. Jeśli chcecie pozbyć się drzew to polecam ich usługi.</p>
+                        <div class="testimonial-author">
+                            <h4>Jeremi</h4>
+                            <p>Opinia z: Google · 9 miesięcy temu</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">Polecam tą firmę. Usługa wykonana z największą starannoscią. Po przycince miejsce pracy zostało starannie uprzatniete. Usługa została wykonana szybko i w umówionym terminie. Stawka konkurencyjna.</p>
+                        <div class="testimonial-author">
+                            <h4>Jarosław Dudziński</h4>
+                            <p>Opinia z: Google · rok temu</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">Estetyczna i zadbana zieleń wokół budynku jest również wizytówką urzędu. Zlecenie pielęgnacji zieleni zostało wykonane przez firmę PALMAR . Dziękujemy, a mieszkańcom pozostawiamy własną ocenę.</p>
+                        <div class="testimonial-author">
+                            <h4>Gmina Łowicz</h4>
+                            <p>Opinia z: Google · 3 lata temu</p>
+                        </div>
+                    </div>
+</div>
+                <div class="slider-dots">
+                    <button class="dot active" data-index="0" aria-label="Opinia 1"></button>
+                    <button class="dot" data-index="1" aria-label="Opinia 2"></button>
+                    <button class="dot" data-index="2" aria-label="Opinia 3"></button>
+                    <button class="dot" data-index="3" aria-label="Opinia 4"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact section" id="kontakt">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Nasz Kontakt</h2>
+            </div>
+            
+            <div style="text-align: center; margin-bottom: 3rem;" class="fade-in">
+                <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 2rem;">Masz pytania lub chcesz umówić bezpłatną wycenę? Skontaktuj się z nami, a z przyjemnością udzielimy wszystkich informacji dotyczących Twojego zlecenia.</p>
+                <a href="/kontakt/" class="btn btn-accent" style="font-size: 1.1rem; padding: 1rem 2.5rem;"><i class="fa-solid fa-envelope"></i> Przejdź do strony kontaktowej</a>
+            </div>
+        </div>
+    </section>
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="info-content">
+                                <h4>Telefon</h4>
+                                <a href="tel:+48783672957">+48 783 672 957</a>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="info-content">
+                                <h4>Email</h4>
+                                <a href="mailto:palmar.8776@gmail.com">palmar.8776@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fa-regular fa-clock"></i></div>
+                            <div class="info-content">
+                                <h4>Godziny pracy</h4>
+                                <p>Pn - Sb: 8:00 - 18:00</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="info-content">
+                                <h4>Obszar działania</h4>
+                                <p>Łowicz i okolice</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links mt-4">
+                        <a href="https://www.facebook.com/profile.php?id=100066960938781" target="_blank" rel="noopener noreferrer" class="social-btn">
+                            <i class="fa-brands fa-facebook-f"></i> Nasz profil na Facebooku
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="map-container fade-in delay-2 mt-5">
+                <iframe src="https://maps.google.com/maps?q=PalMar%20wycinka%20drzew%20%C5%81owicz&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                    width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">PALMAR</a>
+                    <p class="footer-tagline">Profesjonalna wycinka i pielęgnacja drzew w Łowiczu i okolicach.</p>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Menu ułatwień</h4>
+                    <ul class="footer-links">
+                        <li><a href="#uslugi">Usługi</a></li>
+                        <li><a href="#dlaczego-my">Dlaczego my</a></li>
+                        <li><a href="#realizacje">Realizacje</a></li>
+                        <li><a href="#cennik">Cennik</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact-col">
+                    <h4>Kontakt bezpośredni</h4>
+                    <ul class="footer-contact-list">
+                        <li><a href="tel:+48783672957"><i class="fa-solid fa-phone"></i> +48 783 672 957</a></li>
+                        <li><a href="mailto:palmar.8776@gmail.com"><i class="fa-solid fa-envelope"></i> palmar.8776@gmail.com</a></li>
+                        <li><i class="fa-solid fa-location-dot"></i> Łowicz i okolice</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Palmar. Wszelkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
